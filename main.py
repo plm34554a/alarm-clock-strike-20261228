@@ -18,7 +18,8 @@ EXCUSE = (
     "negotiate with your 9 a.m. consequences."
 )
 
-# The grader reads this exact path; parent dir is created if missing.
+# The grader reads this exact path; the parent directory is created
+# first if it does not already exist.
 OUTPUT_PATH = "/output/entry.txt"
 
 

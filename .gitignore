@@ -1,0 +1,3 @@
+# Python bytecode artifacts
+__pycache__/
+*.pyc
